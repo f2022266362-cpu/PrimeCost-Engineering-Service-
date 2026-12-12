@@ -8,6 +8,30 @@ import { SITE_URL } from '../seo/site';
 import NotFound from './NotFound';
 import QuickQuoteForm from '../components/QuickQuoteForm';
 
+// Per-article related service links, so each guide points readers (and link
+// equity) to the most relevant money page instead of the same three every time.
+const DEFAULT_RELATED = [
+  ['/services/structural-engineering', 'Structural Engineering'],
+  ['/services/sign-stamp-services', 'PE Stamp Services'],
+  ['/services/permit-correction', 'Permit Corrections'],
+];
+const RELATED_SERVICES = {
+  'structural-engineer-letter-lender-closing': [['/services/structural-engineering', 'Structural Engineering'], ['/services/inspection-assessment', 'Inspection & Assessment'], ['/services/sign-stamp-services', 'PE Stamp Services']],
+  'foundation-engineer-letter-houston': [['/services/structural-engineering', 'Structural Engineering'], ['/services/inspection-assessment', 'Inspection & Assessment']],
+  'structural-steel-shop-drawings': [['/services/shop-drawings', 'Steel Shop Drawings'], ['/services/sign-stamp-services', 'PE Stamp Services'], ['/services/bim-cad', 'BIM & CAD']],
+  'pe-stamp-shop-drawings-texas': [['/services/shop-drawings', 'Steel Shop Drawings'], ['/services/sign-stamp-services', 'PE Stamp Services']],
+  'delegated-steel-connection-design': [['/services/shop-drawings', 'Steel Shop Drawings'], ['/services/sign-stamp-services', 'PE Stamp Services'], ['/services/structural-engineering', 'Structural Engineering']],
+  'pe-stamping-services': [['/services/sign-stamp-services', 'PE Stamp Services'], ['/services/shop-drawings', 'Steel Shop Drawings'], ['/services/structural-engineering', 'Structural Engineering']],
+  'stamped-submittals-building-product-manufacturers': [['/services/sign-stamp-services', 'PE Stamp Services'], ['/services/shop-drawings', 'Steel Shop Drawings'], ['/services/specialty-engineering', 'Specialty Engineering']],
+  'houston-permit-rejected': [['/services/permit-correction', 'Permit Corrections'], ['/services/structural-engineering', 'Structural Engineering']],
+  'permit-approval-mistakes': [['/services/permit-correction', 'Permit Corrections'], ['/services/structural-engineering', 'Structural Engineering']],
+  'as-built-drawings-importance': [['/services/bim-cad', 'BIM & CAD'], ['/services/shop-drawings', 'Steel Shop Drawings']],
+  'bim-coordination-cost-reduction': [['/services/bim-cad', 'BIM & CAD'], ['/services/mep-engineering', 'MEP Engineering']],
+  'autocad-vs-revit': [['/services/bim-cad', 'BIM & CAD']],
+  'foundation-design-basics': [['/services/structural-engineering', 'Structural Engineering'], ['/services/geotechnical-engineering', 'Geotechnical Engineering']],
+  'outsource-cad-drafting': [['/services/bim-cad', 'BIM & CAD'], ['/services/shop-drawings', 'Steel Shop Drawings']],
+};
+
 // Each article is a real, crawlable URL: /blog/<id>
 export default function BlogPost() {
   const { slug } = useParams();
@@ -116,9 +140,9 @@ export default function BlogPost() {
             <a href={`mailto:Frank.moore@primecost.biz?subject=${encodeURIComponent('Quote request: ' + data.title)}`} style={styles.ctaBtnAlt}>Email Your Plans</a>
           </div>
           <p style={{ ...styles.ctaText, marginTop: '1rem', marginBottom: 0, fontSize: '0.85rem' }}>
-            Related: <Link to="/services/structural-engineering" style={styles.stripLink}>Structural Engineering</Link>{' · '}
-            <Link to="/services/sign-stamp-services" style={styles.stripLink}>PE Stamp Services</Link>{' · '}
-            <Link to="/services/permit-correction" style={styles.stripLink}>Permit Corrections</Link>
+            Related: {(RELATED_SERVICES[slug] || DEFAULT_RELATED).map(([to, label], i) => (
+              <React.Fragment key={to}>{i > 0 ? ' · ' : ''}<Link to={to} style={styles.stripLink}>{label}</Link></React.Fragment>
+            ))}
           </p>
         </aside>
       </article>
