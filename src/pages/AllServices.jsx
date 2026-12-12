@@ -23,6 +23,28 @@ const allServicesData = [
     ]
   },
   {
+    id: 'shop-drawings',
+    icon: 'Ruler',
+    title: 'Steel Shop Drawings',
+    color: '#0B1B2B',
+    subServices: [
+      'Structural Steel Shop Drawings', 'Steel Erection Drawings', 'Steel Beam & Column Details',
+      'Steel Connection Design', 'Steel Fabrication Drawings', 'Anchor Bolt Plans',
+      'Bill of Materials (BOM)', 'Miscellaneous Steel Detailing', 'PE-Sealed Steel Calculations'
+    ]
+  },
+  {
+    id: 'sign-stamp-services',
+    icon: 'FileCheck',
+    title: 'PE Stamp & Shop Drawing Review',
+    color: '#784212',
+    subServices: [
+      'PE Stamp Services', 'Delegated Connection Design', 'Shop Drawing Review',
+      'Sealed Calculations', 'Out-of-State PE Stamping', 'Submittal Review',
+      'Engineer Letters', 'Code Compliance Review'
+    ]
+  },
+  {
     id: 'civil-engineering',
     icon: 'Ruler',
     title: 'Civil Engineering',
