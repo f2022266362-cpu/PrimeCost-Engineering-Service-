@@ -203,24 +203,26 @@ export const servicesData = {
     ]
   },
   'shop-drawings': {
-    name: 'Shop Drawing & CAD Drafting Services',
-    description: 'Accurate CAD and BIM shop drawings for fabrication, including structural steel, architectural woodwork, MEP layouts, and as-built coordination.',
+    name: 'Steel Shop Drawings & Detailing Services',
+    description: 'Structural steel shop drawings, erection drawings, connection details and fabrication drawings for fabricators, erectors and general contractors — checked against the structural drawings, with PE-sealed calculations available when connection design is delegated.',
     whoNeedsIt: [
-      { role: 'Fabricators', context: 'Require highly detailed layout drawings for manufacturing steel, wood, glass, or cabinetry.' },
-      { role: 'Subcontractors', context: 'Need field layout and coordination drawings to install HVAC, piping, or framing.' },
-      { role: 'General Contractors', context: 'Need coordinated as-built drawings for building permits and facilities management.' }
+      { role: 'Steel Fabricators', context: 'Need accurate piece and assembly drawings, anchor bolt plans and bills of material to cut, drill, weld and ship steel.' },
+      { role: 'Steel Erectors', context: 'Need clear erection drawings with piece marks, elevations and connection details to set steel safely in the field.' },
+      { role: 'General Contractors', context: 'Need steel shop drawings coordinated with the architectural and structural sets so submittals get approved the first time.' },
+      { role: 'Building Product Manufacturers', context: 'Need project-specific detailing and PE-sealed calculations for railings, canopies, stairs and miscellaneous steel.' }
     ],
     process: [
-      { step: '1', title: 'Engineering Intake', desc: 'Review structural calculations and design drawings.' },
-      { step: '2', title: 'CAD/BIM Modeling', desc: 'Create precise 2D details or 3D coordinate models.' },
-      { step: '3', title: 'Clash Review', desc: 'Verify dimensions and check for conflicts between structural and MEP elements.' },
-      { step: '4', title: 'Detail Transmittal', desc: 'Produce final shop drawings ready for workshop fabrication.' }
+      { step: '1', title: 'Design Intake', desc: 'Review the structural drawings, specifications and connection requirements from the engineer of record.' },
+      { step: '2', title: 'Steel Detailing', desc: 'Model and detail members, connections and assemblies, and raise RFIs early where the design is unclear.' },
+      { step: '3', title: 'Checking', desc: 'Cross-check every member size, elevation, bolt and weld callout against the structural and architectural drawings.' },
+      { step: '4', title: 'Submittal & Revisions', desc: 'Issue erection and shop drawings for review and track revisions against engineer and architect comments.' }
     ],
-    deliverables: ['Structural Steel Shop Drawings', 'Millwork & Cabinet Shop Drawings', 'MEP Coordination Drawings', 'As-Built CAD Drafts', 'Fabrication Spool Drawings'],
-    software: ['AutoCAD', 'Revit', 'SolidWorks'],
+    deliverables: ['Erection Drawings with Piece Marks', 'Beam, Column & Brace Shop Details', 'Steel Connection Details', 'Anchor Bolt & Embed Plans', 'Steel Fabrication Drawings', 'Bills of Material (BOM)', 'Stairs, Rails & Miscellaneous Steel', 'PE-Sealed Connection Calculations (when delegated)'],
+    software: ['AutoCAD', 'Revit', 'Tekla Structures'],
     faqs: [
-      { question: 'What are shop drawings?', answer: 'Shop drawings are detailed diagrams that show how a component will be manufactured, fabricated, and installed, bridging the gap between design and construction.' },
-      { question: 'Do you provide as-built drawings?', answer: 'Yes, we update design models to reflect field modifications and deliver coordinated as-built drawings.' }
+      { question: 'What are steel shop drawings?', answer: 'Steel shop drawings translate the engineer of record’s design into the exact pieces a fabricator cuts, drills, welds and ships. They include erection drawings, piece and assembly details, anchor bolt plans and bills of material, all coordinated with the structural drawings.' },
+      { question: 'Can you prepare and seal delegated connection design?', answer: 'Yes. When the contract delegates connection design to the fabricator, our licensed engineers can design the connections and provide PE-sealed calculations as part of the same package. Sealing is quoted per project based on scope and the state involved.' },
+      { question: 'Do you provide steel erection and fabrication drawings?', answer: 'Yes. We prepare erection drawings with piece marks and elevations for the field crew, and fabrication drawings with the dimensions, holes, welds and cut lengths the shop needs. Turnaround depends on tonnage and complexity.' }
     ]
   },
   'sign-stamp-services': {
