@@ -35,8 +35,8 @@ const serviceSeo = {
     description: 'Project estimation support tied to engineered drawings, so your budget matches what will actually be built. For contractors and developers.',
   },
   'shop-drawings': {
-    title: 'Steel Shop Drawings & Structural Shop Drawing Services | PRIMECOST',
-    description: 'Steel shop drawings, erection drawings and connection details for fabricators and contractors, checked by licensed engineers. PE-sealed calcs available.',
+    title: 'Steel Shop Drawings & Detailing Services | PRIMECOST',
+    description: 'Structural steel shop drawings, erection and fabrication drawings and connection details for fabricators and erectors. Checked by licensed PEs; sealed calcs available.',
   },
   'sign-stamp-services': {
     title: 'PE Stamp Services, Shop Drawing Review & Delegated Design | PRIMECOST',

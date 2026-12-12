@@ -23,6 +23,42 @@ export const serviceGuides = {
           'Most rejected shop drawing submittals come back for the same reasons: dimensions that do not match the architectural drawings, connection details with no supporting calculations, or missing information the reviewer needs. We cross-check architectural, structural and MEP drawings before detailing starts and send RFIs early, so the first submittal is complete.',
         ],
       },
+      {
+        heading: 'Steel Erection Drawings for the Field Crew',
+        paragraphs: [
+          'Steel erection drawings tell the crew where every piece goes. We prepare framing plans and elevations with piece marks, anchor bolt and base plate layouts, column schedules, and the field bolt and weld callouts for each connection. Clear erection drawings keep the steel going up safely and on schedule, with fewer stops for field questions.',
+        ],
+        bullets: [
+          'Framing plans and elevations with piece marks',
+          'Anchor bolt plans and base plate layouts',
+          'Column schedules and field-bolt lists',
+          'Field weld and high-strength bolt callouts',
+        ],
+      },
+      {
+        heading: 'Shop Details and Steel Fabrication Drawings',
+        paragraphs: [
+          'For the shop floor, we produce steel fabrication drawings for every main member and assembly — beams, columns, braces, stairs, railings and miscellaneous metals — with the dimensions, hole patterns, weld sizes and cut lengths the fabricator needs. Single-part and assembly drawings are marked to match the erection set, so nothing is detailed twice or shipped short, and bills of material make ordering straightforward.',
+        ],
+        bullets: [
+          'Beam, column and brace shop details',
+          'Single-part and assembly (fabrication) drawings',
+          'Connection details with bolt, weld and plate sizes',
+          'Stairs, handrails, ladders and miscellaneous steel',
+          'Bills of material and advanced bills for ordering',
+        ],
+      },
+      {
+        heading: 'Delegated Connection Design and PE-Sealed Calculations',
+        paragraphs: [
+          'When the engineer of record delegates connection design to the fabricator, the connections must be designed and sealed by a licensed engineer. We prepare the shear, moment and bracing connection calculations and PE-seal them for the project’s state as part of the same shop drawing package, so the submittal is complete and the fabricator is not left chasing a separate engineer. Sealing is quoted per project, based on the scope and the state where the work is permitted.',
+        ],
+        bullets: [
+          'Shear, moment and bracing connection design',
+          'PE-sealed connection calculations',
+          'Coordination with the engineer of record’s design intent',
+        ],
+      },
     ],
     related: [
       { to: '/blog/structural-steel-shop-drawings', label: 'Complete guide to structural steel shop drawings' },
