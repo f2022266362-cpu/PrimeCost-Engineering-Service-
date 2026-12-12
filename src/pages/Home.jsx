@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, ArrowLeft, Star, MapPin, Check } from 'lucide-react';
 import SchemaManager from '../components/SchemaManager';
+import QuickQuoteForm from '../components/QuickQuoteForm';
 import Photo from '../components/ui/Photo';
 import SplitWords, { ScrubWords } from '../motion/SplitWords';
 import { gsap, ScrollTrigger, prefersReducedMotion } from '../motion/gsap';
@@ -596,6 +597,21 @@ export default function Home({ onOpenConsultation, onOpenProposal }) {
               <button key={i} type="button" aria-label={`Show testimonial ${i + 1}`} className={i === activeTestimonial ? 'is-on' : ''} onClick={() => setActiveTestimonial(i)} />
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ───────────── 11. GET A QUOTE ───────────── */}
+      <section className="pc-section" id="home-quote">
+        <div className="pc-wrap" style={{ maxWidth: '640px' }}>
+          <span className="pc-eyebrow">Get started</span>
+          <h2 className="pc-h2" data-split>
+            <SplitWords text="Have drawings to permit?" />{' '}
+            <span className="serif-i"><SplitWords text="Get a free 24-hour quote." /></span>
+          </h2>
+          <p data-reveal style={{ marginBottom: '1.5rem' }}>
+            Send a few details and a licensed engineer replies within one business day. No obligation.
+          </p>
+          <QuickQuoteForm source="Homepage" heading="Tell us about your project" />
         </div>
       </section>
     </div>

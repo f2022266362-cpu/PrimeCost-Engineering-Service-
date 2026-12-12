@@ -1,6 +1,7 @@
 import React, { useState, useCallback } from 'react';
 import SchemaManager from '../components/SchemaManager';
 import ScrollReveal from '../components/ScrollReveal';
+import QuickQuoteForm from '../components/QuickQuoteForm';
 
 const pricingTiers = [
   {
@@ -414,17 +415,19 @@ export default function Pricing() {
           <p style={{ color: '#2d3748', fontSize: '1rem', marginBottom: '1.75rem' }}>
             Send us your plans or project description — we'll respond with a detailed proposal within 24 hours.
           </p>
+          <div style={{ maxWidth: '560px', margin: '0 auto 1.5rem' }}>
+            <QuickQuoteForm source="Pricing page" heading="Get your fixed-fee quote in 24 hours" />
+          </div>
+          <p style={{ color: '#2d3748', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
+            Prefer email? Reach us directly:
+          </p>
           <a href="mailto:Frank.moore@primecost.biz" style={{
-            backgroundColor: '#0c1f3d',
-            color: '#fff',
-            padding: '1rem 2.5rem',
-            borderRadius: '8px',
+            color: '#0c1f3d',
             fontWeight: '700',
-            fontSize: '1rem',
-            textDecoration: 'none',
-            display: 'inline-block'
+            fontSize: '0.95rem',
+            textDecoration: 'underline'
           }}>
-            Request Engineering Consultation
+            Frank.moore@primecost.biz
           </a>
         </div>
       </section>
